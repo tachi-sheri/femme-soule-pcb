@@ -1,5 +1,7 @@
 # FEMME SOULE · 《酒鬼女神的酒诡》双面沉金 NFC PCB 谷子（四版本开源合集）
 
+**🔗 在线联动：** [立创开源硬件平台（OSHWHub）工程主页](https://oshwhub.com/eda_daiofzcg/project_pflzjtmj) ｜ [在嘉立创 EDA 专业版中打开工程](https://pro.lceda.cn/editor#id=c8ac398b0c7e4510ab5863d41cbc8682)
+
 ![FEMME SOULE 多配色封面预览](docs/images/cover_hero_4editions.png)
 
 > **同人二创开源硬件项目** · 角色：**梵·醺儿（Femme Soule）** · 作品：《酒鬼女神的酒诡》（*PUKEY GODDESS SHOT TRICK*）  
@@ -60,7 +62,9 @@
 
 ## 🧰 EDA 工程与制造导出（2026-12-15）
 
-四套方案的真实导出文件已随仓库提供，分别放在对应版本目录的 `eda_exports/` 下。全部由 **EasyEDA Pro v4.1.128（嘉立创 EDA 专业版）** 生成，文件名保留导出时的版本标识：
+四套方案的真实导出文件已随仓库提供，分别放在对应版本目录的 `eda_exports/` 下。全部由 **EasyEDA Pro v4.1.128（嘉立创 EDA 专业版）** 生成，文件名保留导出时的版本标识。
+
+在线协作入口见文首的[立创开源硬件平台工程主页](https://oshwhub.com/eda_daiofzcg/project_pflzjtmj)与[嘉立创 EDA 专业版编辑器](https://pro.lceda.cn/editor#id=c8ac398b0c7e4510ab5863d41cbc8682)（云端绑定主设计为方案 C，需登录嘉立创 EDA）；本仓库保存的是 2026-12-15 的离线导出快照，云端内容后续可能继续更新。
 
 | 仓库版本 | EasyEDA Pro 工程 | Gerber 生产包 | 坐标表 | 位号图 / BOM 等 PDF | AutoCAD 2007 DXF |
 | :--- | :--- | :--- | :--- | :--- | :--- |
