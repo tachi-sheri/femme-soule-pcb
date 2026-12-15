@@ -1,0 +1,7 @@
+﻿Side,EDA_Layer,FileName,Mirror_In_EDA,AutoCrop_Width_mm,AutoCrop_Height_mm,TopLeft_X_mm,TopLeft_Y_mm,BotLeft_X_mm,BotLeft_Y_mm,Center_X_mm,Center_Y_mm
+FRONT,TopLayer,EDA导入_1_顶层铜皮_TopLayer.png,否,50.890,69.355,1.411,70.828,1.411,1.473,26.856,36.150
+FRONT,TopSolderMaskLayer,EDA导入_2_顶层阻焊开窗_TopSolderMask.png,否,50.890,69.355,1.411,70.828,1.411,1.473,26.856,36.150
+FRONT,TopSilkLayer,EDA导入_3_顶层丝印_TopSilkLayer.png,否,46.350,63.432,3.650,66.317,3.650,2.885,26.825,34.601
+BACK_MIRRORED,BottomLayer,EDA导入_1_底层铜皮_BottomLayer_镜像.png,是,50.859,69.355,1.442,70.828,1.442,1.473,26.871,36.150
+BACK_MIRRORED,BottomSolderMaskLayer,EDA导入_2_底层阻焊开窗_BottomSolderMask_镜像.png,是,50.859,69.355,1.442,70.828,1.442,1.473,26.871,36.150
+BACK_MIRRORED,BottomSilkLayer,EDA导入_3_底层丝印_BottomSilkLayer_镜像.png,是,46.350,63.371,3.650,66.317,3.650,2.946,26.825,34.631
