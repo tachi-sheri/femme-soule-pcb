@@ -58,6 +58,26 @@
 
 ---
 
+## 🧰 EDA 工程与制造导出（2026-12-15）
+
+四套方案的真实导出文件已随仓库提供，分别放在对应版本目录的 `eda_exports/` 下。全部由 **EasyEDA Pro v4.1.128（嘉立创 EDA 专业版）** 生成，文件名保留导出时的版本标识：
+
+| 仓库版本 | EasyEDA Pro 工程 | Gerber 生产包 | 坐标表 | 位号图 / BOM 等 PDF | AutoCAD 2007 DXF |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| 01 原尺寸满血双面版 | `ProPrj_FEMME_SOULE_双面终稿_2026-12-15.epro2` | `双面终稿.zip` | `双面终稿.xlsx` | `双面终稿.pdf` | `双面终稿_AutoCAD2007.dxf` |
+| 02 方案 A | `ProPrj_FEMME_SOULE_方案A_2026-12-15.epro2` | `方案A.zip` | `方案A.xlsx` | `方案A.pdf` | `方案A_AutoCAD2007.dxf` |
+| 03 方案 B | `ProPrj_FEMME_SOULE_方案B_2026-12-15.epro2` | `方案B.zip` | `方案B.xlsx` | `方案B.pdf` | `方案B_AutoCAD2007.dxf` |
+| 04 方案 C | `ProPrj_FEMME SOULE 双面沉金NFC PCB谷子(方案C)_2026-12-15.epro2` | `方案C.zip` | `方案C.xlsx` | `方案C.pdf` | `方案C_AutoCAD2007.dxf` |
+
+- **Gerber 生产包**：每个 `*.zip` 内含顶层/底层铜皮（GTL/GBL）、顶/底层丝印（GTO/GBO）、顶/底层阻焊（GTS/GBS）、板框（GKO）、钻孔图（GDD）、PTH 钻孔（DRL）、飞针测试 JSON 与下单提示。
+- **EasyEDA Pro 工程**：`*.epro2` 可在嘉立创 EDA 专业版中打开并继续编辑；其中 04 方案 C 的导出文件内部标题为「4版本合集」，绑定主工程为方案 C。
+- **坐标表与 PDF**：`*.xlsx` 为元件坐标/贴片表，本设计为纯 PCB 艺术板，没有电子元器件，因此只有表头行；每个 PDF 共 6 页，包含顶/底面自动位号图与 BOM 等导出内容。
+- **大体积 DXF**：四个 `*_AutoCAD2007.dxf` 是未简化的 AutoCAD 2007 ASCII 矢量导出，每个约 67–88 MB，包含板框、铜层、阻焊、丝印、钢网、孔层等图层，请按需单独下载。
+- **公开版工程已清理账号元数据**：EasyEDA 导出的 `.epru` 会写入 `user` 对象（账号 uuid、username、nickname）。随仓库发布的 `.epro2` 已将这些 `user` 对象置空并重新封装，不改变任何原理图、器件、PCB 图元、图层或规则数据；因此发布的 `.epro2` 压缩字节与厂商原始导出不同，其余 16 个文件按原样发布。
+- **完整性校验**：全部 20 份导出文件的 SHA-256 见 [EXPORT_CHECKSUMS.sha256](EXPORT_CHECKSUMS.sha256)，每个 `eda_exports/README_导出说明.txt` 也列出了该版本的文件清单与用途。
+
+---
+
 ## 🛠️ 嘉立创打样与 0 元过券避坑指南
 
 1. **推荐下单参数（立创 EDA 一键导出 Gerber 下单）**：
@@ -98,12 +118,14 @@ FEMME_SOULE_PCB_GitHub整合包/
 ├── LICENSE                                            # CC BY-NC-SA 4.0 官方协议全文
 ├── NOTICE.md                                          # 项目版权、同人声明与原协议摘要
 ├── .gitignore
+├── .gitattributes                                     # 导出文件保持二进制原样，不做换行转换
+├── EXPORT_CHECKSUMS.sha256                            # 20 份 EDA/制造导出文件的 SHA-256
 ├── artwork_masters/                                   # 正反四色终稿母图（1752×2336）
 ├── docs/images/                                       # 多配色预览、3D 渲染与对比图
-├── 01_原尺寸满血双面版_74.85x99.80mm/                  # 满血版图层、DXF、SVG、19孔表与预留EDA导出目录
-├── 02_方案A_正面原味_背面暗纹浮雕_过券版/               # 方案A 完整制造文件与仿真图
-├── 03_方案B_双面均分精炼沉金_过券版/                    # 方案B 完整制造文件与仿真图
-└── 04_方案C_等比微缩挂件_53.7x71.7mm_实测过券版/        # 方案C 完整制造文件（含360°细框省金阻焊）
+├── 01_原尺寸满血双面版_74.85x99.80mm/                  # 满血版：eda_exports 实际工程/Gerber/PDF/DXF + 图层、19孔表与仿真图
+├── 02_方案A_正面原味_背面暗纹浮雕_过券版/               # 方案A：eda_exports 实际工程/Gerber/PDF/DXF + 图层与仿真图
+├── 03_方案B_双面均分精炼沉金_过券版/                    # 方案B：eda_exports 实际工程/Gerber/PDF/DXF + 图层与仿真图
+└── 04_方案C_等比微缩挂件_53.7x71.7mm_实测过券版/        # 方案C：eda_exports 实际工程/Gerber/PDF/DXF + 图层与仿真图
 ```
 
 ---

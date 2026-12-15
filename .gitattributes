@@ -1,0 +1,6 @@
+# Keep vendor-exported design files byte-exact across Windows/Linux checkouts.
+*.epro2 binary
+*.pdf binary
+*.zip binary
+*.xlsx binary
+*.dxf binary
