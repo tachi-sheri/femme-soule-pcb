@@ -6,3 +6,7 @@ desktop.ini
 *.bak
 *.log
 ~$*
+
+# Local scratch / heavy 3D meshes & platform upload cache
+**/3d_model/
+docs/images/oshwhub_covers/
